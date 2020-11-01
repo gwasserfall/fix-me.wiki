@@ -5,4 +5,6 @@ Delimiter : ascii <1 soh> (Start of Heading) non-printable character is used as 
 
 ## Heartbeat
 
+The '^' character is used to represent SOH character.
+
 `8=FIX.4.2^9=58^35=0^49=BuySide^56=SellSide^34=4^52=20190605-12:19:52.060^10=165^`
