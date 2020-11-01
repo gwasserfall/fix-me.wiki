@@ -3,6 +3,16 @@
 Delimiter : ascii <1 soh> (Start of Heading) non-printable character is used as the delimiter for all messages.
 
 
+## Creating a message in Java 11
+
+Timestamp : Field id :: 52
+`java
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+
+LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HH:mm:ss.SSS"))
+`
+
 ## Heartbeat
 
 The '^' character is used to represent SOH character.
