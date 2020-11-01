@@ -6,6 +6,7 @@ Delimiter : ascii <1 soh> (Start of Heading) non-printable character is used as 
 ## Creating a message in Java 11
 
 Timestamp : Field id :: 52
+
 `java
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
