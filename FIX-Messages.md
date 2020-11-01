@@ -9,14 +9,12 @@ Timestamp : Field id :: 52
 
 
 ``` java
-This is code?
-```
-
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
 LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HH:mm:ss.SSS"))
+```
 
 
 
